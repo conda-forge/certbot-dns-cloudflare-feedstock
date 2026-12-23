@@ -1,5 +1,5 @@
 context:
-  version: "5.11.0"
+  version: "5.12.1"
 
 package:
   name: certbot-dns-cloudflare
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-cloudflare/certbot_dns_cloudflare-${{ version }}.tar.gz
-  sha256: 02c039db44ea1aeb70d14738ba717c3f018906c827afae72d391e958886dbaa3
+  sha256: e1469d695cf64b4a4346b0ebbd361449971ec9d7a0cae49898204421f42cbc2e
 
 build:
   noarch: python
